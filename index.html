@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarienne – Your World, Curated</title>
+  <meta name="description" content="Tarienne connects thoughtful sellers with people who value meaningful products. A curated commerce space for creators and conscious shoppers.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="Tarienne" style="height:44px;object-fit:contain;vertical-align:middle;"></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="nav-dropdown">
+        <a href="brands.html">Featured Brands ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="nivora-galerie.html">Nivora Galerie</a>
+          <a href="elite-giftlab.html">The Elite Giftlab</a>
+        </div>
+      </li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="order.html" class="nav-cta">Shop Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div>
+        <!-- Language Switcher -->
+        <div class="fade-up" style="display:inline-flex;align-items:center;gap:4px;background:rgba(235,89,0,0.08);border:1px solid rgba(235,89,0,0.2);border-radius:24px;padding:6px 14px;font-size:12px;margin-bottom:20px;">
+          <a href="index.html" style="background:var(--orange);color:white;padding:2px 8px;border-radius:12px;font-weight:500;text-decoration:none;">English</a>
+          <span style="color:rgba(0,0,0,0.2);font-size:11px;">/</span>
+          <a href="index-mal.html" style="color:var(--muted);font-weight:500;text-decoration:none;padding:2px 8px;">മലയാളം</a>
+        </div>
+        <span class="hero-tag fade-up">✦ Curated Commerce</span>
+        <h1 class="fade-up">Your World,<br><em>Curated.</em></h1>
+        <p class="hero-sub fade-up">Big dreams. Small brands. Zero compromise.</p>
+        <p class="hero-desc fade-up">
+          Tarienne connects customers with thoughtful creators and small businesses.
+          Discover products that are meaningful, personal, and made with intention.
+        </p>
+        <div class="hero-actions fade-up">
+          <a href="order.html" class="btn-primary">I'm a Customer</a>
+          <a href="vendor.html" class="btn-secondary">I'm a Vendor</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card fade-up">
+          <p class="hero-card-label">Featured this week</p>
+          <div class="hero-card-item">
+            <div class="hero-card-dot"></div>
+            <div class="hero-card-text">
+              Affirmation Card Decks
+              <small>Nivora Galerie · from ₹299</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot yellow"></div>
+            <div class="hero-card-text">
+              Korean & Malayalam Sticker Packs
+              <small>Nivora Galerie · Printable</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot"></div>
+            <div class="hero-card-text">
+              WhatsApp Sticker Packs
+              <small>Nivora Galerie · FREE 🎉</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot yellow"></div>
+            <div class="hero-card-text">
+              Curated Gift Boxes
+              <small>The Elite Giftlab · Coming soon</small>
+            </div>
+          </div>
+          <div class="hero-badge">
+            🎉 Free WhatsApp sticker packs available now!
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section class="how-it-works">
+    <div class="section-inner">
+      <span class="section-tag">How It Works</span>
+      <h2 class="section-title">Simple. <em>Seamless.</em> Human.</h2>
+      <p class="section-desc">From discovery to delivery, we keep things clear and structured so you can focus on what matters.</p>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">01</div>
+          <span class="step-icon">🔍</span>
+          <h3>Discover</h3>
+          <p>Browse our curated brands and find products made with real intention and care.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">02</div>
+          <span class="step-icon">🛒</span>
+          <h3>Order</h3>
+          <p>Place your order through our simple form. No account needed, no friction.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">03</div>
+          <span class="step-icon">📦</span>
+          <h3>Fulfil</h3>
+          <p>Sellers prepare and ship your order. We keep you informed every step of the way.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">04</div>
+          <span class="step-icon">✨</span>
+          <h3>Enjoy</h3>
+          <p>Receive your thoughtfully curated product. Made with love, delivered with care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURED BRANDS ── -->
+  <section class="brands">
+    <div class="section-inner">
+      <span class="section-tag">Featured Brands</span>
+      <h2 class="section-title">Meet the <em>Creators</em></h2>
+      <p class="section-desc">Every brand on Tarienne is handpicked. Real people, real stories, real products.</p>
+      <div class="brands-grid">
+        <a href="nivora-galerie.html" class="brand-card">
+          <div class="brand-card-header">
+            <div class="brand-name">Nivora Galerie</div>
+            <div class="brand-tagline">Mindful living · Digital products · Affirmations</div>
+          </div>
+          <div class="brand-card-body">
+            <p class="brand-desc">A thoughtful collection of affirmation cards, printable sticker packs, and digital products designed to bring calm and intention to your everyday life.</p>
+            <div class="brand-products">
+              <span class="product-tag">Affirmation Cards</span>
+              <span class="product-tag">Sticker Packs</span>
+              <span class="product-tag">Printables</span>
+              <span class="product-tag">WhatsApp Stickers</span>
+            </div>
+            <span class="brand-link">Explore Collection →</span>
+          </div>
+        </a>
+        <a href="elite-giftlab.html" class="brand-card">
+          <div class="brand-card-header">
+            <div class="brand-name">The Elite Giftlab</div>
+            <div class="brand-tagline">Curated gifts · Thoughtful packaging · Special moments</div>
+          </div>
+          <div class="brand-card-body">
+            <p class="brand-desc">Beautifully curated gift boxes and experiences for every occasion. Because the right gift says everything words can't.</p>
+            <div class="brand-products">
+              <span class="product-tag">Gift Boxes</span>
+              <span class="product-tag">Occasion Gifts</span>
+              <span class="product-tag">Custom Hampers</span>
+            </div>
+            <span class="brand-link">Explore Collection →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHATSAPP ── -->
+  <section class="whatsapp-section">
+    <div class="section-inner">
+      <div class="whatsapp-inner">
+        <div>
+          <div class="whatsapp-badge">
+            <span>💬</span> We're on WhatsApp
+          </div>
+          <h2 class="section-title">Chat with us<br><em>instantly</em></h2>
+          <p class="section-desc" style="margin-bottom:28px;">
+            Have a question about a product? Want to know more before ordering?
+            Just tap and chat. We respond quickly and personally.
+          </p>
+          <ul class="form-points" style="margin-bottom:32px;">
+            <li>Ask about products before you buy</li>
+            <li>Get order updates in real time</li>
+            <li>Grab your free WhatsApp sticker packs</li>
+            <li>Talk to a real human, not a bot</li>
+          </ul>
+          <a href="https://wa.me/919187534700" target="_blank" class="btn-whatsapp">
+            <span>💬</span> Tap to Chat on WhatsApp
+          </a>
+        </div>
+        <div class="whatsapp-visual">
+          <span class="whatsapp-phone">📱</span>
+          <span class="whatsapp-number">+91 91875 34700</span>
+          <span class="whatsapp-hint">Available on WhatsApp</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <span class="footer-brand-name">Tarienne</span>
+          <p class="footer-brand-desc">A curated commerce space connecting thoughtful sellers with people who value meaningful products.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="brands.html">Featured Brands</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="order.html">Place an Order</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Brands</h4>
+          <ul>
+            <li><a href="nivora-galerie.html">Nivora Galerie</a></li>
+            <li><a href="elite-giftlab.html">The Elite Giftlab</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://wa.me/919187534700" target="_blank">WhatsApp</a></li>
+            <li><a href="mailto:tarienneofficial@gmail.com">Email Us</a></li>
+            <li><a href="vendor.html">Become a Vendor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Tarienne 2025. Big dreams. Small brands. Zero compromise.</span>
+        <span>Kakkanadu, Kochi, Kerala, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

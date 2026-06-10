@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarienne – നിങ്ങളുടെ ലോകം, ക്യൂറേറ്റ് ചെയ്തത്</title>
+  <meta name="description" content="Tarienne ഉപഭോക്താക്കളെയും വിൽപ്പനക്കാരെയും ബന്ധിപ്പിക്കുന്നു.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(235,89,0,0.08);
+      border: 1px solid rgba(235,89,0,0.2);
+      border-radius: 24px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-family: var(--font-body);
+      margin-bottom: 28px;
+    }
+    .lang-switcher a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 12px;
+      transition: all 0.2s;
+    }
+    .lang-switcher a.active {
+      background: var(--orange);
+      color: white;
+    }
+    .lang-switcher a:hover:not(.active) { color: var(--orange); }
+    .lang-divider { color: rgba(0,0,0,0.2); font-size: 11px; }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="Tarienne" style="height:44px;object-fit:contain;vertical-align:middle;"></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index-mal.html">ഹോം</a></li>
+      <li class="nav-dropdown">
+        <a href="brands.html">ബ്രാൻഡുകൾ ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="nivora-galerie.html">Nivora Galerie</a>
+          <a href="elite-giftlab.html">The Elite Giftlab</a>
+        </div>
+      </li>
+      <li><a href="about.html">ഞങ്ങളെ കുറിച്ച്</a></li>
+      <li><a href="order-mal.html">ഓർഡർ</a></li>
+      <li><a href="order-mal.html" class="nav-cta">ഷോപ്പ് ചെയ്യൂ</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div>
+        <!-- Language Switcher -->
+        <div class="lang-switcher fade-up">
+          <a href="index.html">English</a>
+          <span class="lang-divider">/</span>
+          <a href="index-mal.html" class="active">മലയാളം</a>
+        </div>
+
+        <span class="hero-tag fade-up">✦ ക്യൂറേറ്റഡ് കൊമേഴ്സ്</span>
+        <h1 class="fade-up">നിങ്ങളുടെ ലോകം,<br><em>ക്യൂറേറ്റ് ചെയ്തത്.</em></h1>
+        <p class="hero-sub fade-up">വലിയ സ്വപ്നങ്ങൾ. ചെറിയ ബ്രാൻഡുകൾ. ഒരു വിട്ടുവീഴ്ചയും ഇല്ല.</p>
+        <p class="hero-desc fade-up">
+          Tarienne ഉപഭോക്താക്കളെ ചിന്തനശീലമുള്ള സ്രഷ്ടാക്കളുമായും ചെറുകിട ബിസിനസ്സുകളുമായും ബന്ധിപ്പിക്കുന്നു.
+          ഉദ്ദേശ്യത്തോടെ നിർമ്മിച്ച അർഥവത്തായ ഉൽപ്പന്നങ്ങൾ കണ്ടെത്തൂ.
+        </p>
+        <div class="hero-actions fade-up">
+          <a href="order-mal.html" class="btn-primary">ഞാൻ ഒരു കസ്റ്റമർ ആണ്</a>
+          <a href="vendor-mal.html" class="btn-secondary">ഞാൻ ഒരു സെല്ലർ ആണ്</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card fade-up">
+          <p class="hero-card-label">ഈ ആഴ്ച ശ്രദ്ധേയം</p>
+          <div class="hero-card-item">
+            <div class="hero-card-dot"></div>
+            <div class="hero-card-text">
+              അഫർമേഷൻ കാർഡ് ഡെക്കുകൾ
+              <small>Nivora Galerie · ₹299 മുതൽ</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot yellow"></div>
+            <div class="hero-card-text">
+              കൊറിയൻ & മലയാളം സ്റ്റിക്കർ പാക്കുകൾ
+              <small>Nivora Galerie · പ്രിന്റബിൾ</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot"></div>
+            <div class="hero-card-text">
+              WhatsApp സ്റ്റിക്കർ പാക്കുകൾ
+              <small>Nivora Galerie · സൗജന്യം 🎉</small>
+            </div>
+          </div>
+          <div class="hero-card-item">
+            <div class="hero-card-dot yellow"></div>
+            <div class="hero-card-text">
+              ക്യൂറേറ്റഡ് ഗിഫ്റ്റ് ബോക്സുകൾ
+              <small>The Elite Giftlab · ഉടൻ വരുന്നു</small>
+            </div>
+          </div>
+          <div class="hero-badge">
+            🎉 സൗജന്യ WhatsApp സ്റ്റിക്കർ പാക്കുകൾ ഇപ്പോൾ ലഭ്യം!
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section class="how-it-works">
+    <div class="section-inner">
+      <span class="section-tag">എങ്ങനെ പ്രവർത്തിക്കുന്നു</span>
+      <h2 class="section-title">ലളിതം. <em>സുഗമം.</em> മാനവികം.</h2>
+      <p class="section-desc">കണ്ടെത്തൽ മുതൽ ഡെലിവറി വരെ, ഞങ്ങൾ കാര്യങ്ങൾ വ്യക്തവും ക്രമവ്യവസ്ഥിതവുമാക്കുന്നു.</p>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">01</div>
+          <span class="step-icon">🔍</span>
+          <h3>കണ്ടെത്തുക</h3>
+          <p>ഞങ്ങളുടെ ക്യൂറേറ്റഡ് ബ്രാൻഡുകൾ ബ്രൗസ് ചെയ്ത് ഉദ്ദേശ്യത്തോടെ നിർമ്മിച്ച ഉൽപ്പന്നങ്ങൾ കണ്ടെത്തൂ.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">02</div>
+          <span class="step-icon">🛒</span>
+          <h3>ഓർഡർ ചെയ്യുക</h3>
+          <p>ഞങ്ങളുടെ ലളിതമായ ഫോം വഴി ഓർഡർ ചെയ്യൂ. അക്കൗണ്ട് ആവശ്യമില്ല.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">03</div>
+          <span class="step-icon">📦</span>
+          <h3>ഡെലിവർ ചെയ്യുക</h3>
+          <p>വിൽപ്പനക്കാർ ഓർഡർ തയ്യാറാക്കി ഷിപ്പ് ചെയ്യുന്നു. ഞങ്ങൾ നിങ്ങളെ അപ്ഡേറ്റ് ചെയ്യും.</p>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">04</div>
+          <span class="step-icon">✨</span>
+          <h3>ആസ്വദിക്കുക</h3>
+          <p>സ്നേഹത്തോടെ നിർമ്മിച്ച, ശ്രദ്ധയോടെ ഡെലിവർ ചെയ്ത ഉൽപ്പന്നം സ്വീകരിക്കൂ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BRANDS ── -->
+  <section class="brands">
+    <div class="section-inner">
+      <span class="section-tag">ശ്രദ്ധേയ ബ്രാൻഡുകൾ</span>
+      <h2 class="section-title">സ്രഷ്ടാക്കളെ <em>പരിചയപ്പെടൂ</em></h2>
+      <p class="section-desc">Tarienne-ലെ ഓരോ ബ്രാൻഡും ശ്രദ്ധാപൂർവ്വം തിരഞ്ഞെടുക്കപ്പെട്ടതാണ്. യഥാർത്ഥ ആളുകൾ, യഥാർത്ഥ കഥകൾ.</p>
+      <div class="brands-grid">
+        <a href="nivora-galerie.html" class="brand-card">
+          <div class="brand-card-header">
+            <div class="brand-name">Nivora Galerie</div>
+            <div class="brand-tagline">മൈൻഡ്ഫുൾ ലിവിങ് · ഡിജിറ്റൽ പ്രൊഡക്ടുകൾ · അഫർമേഷനുകൾ</div>
+          </div>
+          <div class="brand-card-body">
+            <p class="brand-desc">അഫർമേഷൻ കാർഡുകൾ, പ്രിന്റബിൾ സ്റ്റിക്കർ പാക്കുകൾ, ഡിജിറ്റൽ ഉൽപ്പന്നങ്ങൾ — ദൈനംദിന ജീവിതത്തിൽ ശാന്തിയും ഉദ്ദേശ്യബോധവും കൊണ്ടുവരാൻ.</p>
+            <div class="brand-products">
+              <span class="product-tag">അഫർമേഷൻ കാർഡുകൾ</span>
+              <span class="product-tag">സ്റ്റിക്കർ പാക്കുകൾ</span>
+              <span class="product-tag">പ്രിന്റബിൾസ്</span>
+            </div>
+            <span class="brand-link">കളക്ഷൻ കാണൂ →</span>
+          </div>
+        </a>
+        <a href="elite-giftlab.html" class="brand-card">
+          <div class="brand-card-header">
+            <div class="brand-name">The Elite Giftlab</div>
+            <div class="brand-tagline">ക്യൂറേറ്റഡ് ഗിഫ്റ്റുകൾ · ചിന്തനശീലമായ പാക്കേജിംഗ്</div>
+          </div>
+          <div class="brand-card-body">
+            <p class="brand-desc">ഓരോ അവസരത്തിനും അനുയോജ്യമായ ഭംഗിയായി ക്യൂറേറ്റ് ചെയ്ത ഗിഫ്റ്റ് ബോക്സുകൾ.</p>
+            <div class="brand-products">
+              <span class="product-tag">ഗിഫ്റ്റ് ബോക്സുകൾ</span>
+              <span class="product-tag">കസ്റ്റം ഹാംപേഴ്സ്</span>
+            </div>
+            <span class="brand-link">ഉടൻ വരുന്നു →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHATSAPP ── -->
+  <section class="whatsapp-section">
+    <div class="section-inner">
+      <div class="whatsapp-inner">
+        <div>
+          <div class="whatsapp-badge">
+            <span>💬</span> ഞങ്ങൾ WhatsApp-ൽ ഉണ്ട്
+          </div>
+          <h2 class="section-title">ഞങ്ങളുമായി<br><em>ഉടൻ ചാറ്റ് ചെയ്യൂ</em></h2>
+          <p class="section-desc" style="margin-bottom:28px;">
+            ഒരു ഉൽപ്പന്നത്തെ കുറിച്ച് ചോദ്യങ്ങളുണ്ടോ? ടാപ്പ് ചെയ്ത് ചാറ്റ് ചെയ്യൂ.
+          </p>
+          <a href="https://wa.me/919187534700" target="_blank" class="btn-whatsapp">
+            <span>💬</span> WhatsApp-ൽ ചാറ്റ് ചെയ്യാൻ ടാപ്പ് ചെയ്യൂ
+          </a>
+        </div>
+        <div class="whatsapp-visual">
+          <span class="whatsapp-phone">📱</span>
+          <span class="whatsapp-number">+91 91875 34700</span>
+          <span class="whatsapp-hint">WhatsApp-ൽ ലഭ്യം</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <span class="footer-brand-name">Tarienne</span>
+          <p class="footer-brand-desc">ഉദ്ദേശ്യബോധമുള്ള വിൽപ്പനക്കാരെ അർഥവത്തായ ഉൽപ്പന്നങ്ങൾ വിലമതിക്കുന്ന ആളുകളുമായി ബന്ധിപ്പിക്കുന്ന ക്യൂറേറ്റഡ് കൊമേഴ്സ് സ്പേസ്.</p>
+        </div>
+        <div class="footer-col">
+          <h4>പര്യവേക്ഷണം ചെയ്യൂ</h4>
+          <ul>
+            <li><a href="index-mal.html">ഹോം</a></li>
+            <li><a href="brands.html">ബ്രാൻഡുകൾ</a></li>
+            <li><a href="about.html">ഞങ്ങളെ കുറിച്ച്</a></li>
+            <li><a href="order-mal.html">ഓർഡർ ചെയ്യൂ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>ബ്രാൻഡുകൾ</h4>
+          <ul>
+            <li><a href="nivora-galerie.html">Nivora Galerie</a></li>
+            <li><a href="elite-giftlab.html">The Elite Giftlab</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>ബന്ധപ്പെടൂ</h4>
+          <ul>
+            <li><a href="https://wa.me/919187534700" target="_blank">WhatsApp</a></li>
+            <li><a href="mailto:tarienneofficial@gmail.com">ഇമെയിൽ</a></li>
+            <li><a href="vendor-mal.html">വെൻഡർ ആകൂ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Tarienne 2025. വലിയ സ്വപ്നങ്ങൾ. ചെറിയ ബ്രാൻഡുകൾ. ഒരു വിട്ടുവീഴ്ചയും ഇല്ല.</span>
+        <span>കക്കനാട്, കൊച്ചി, കേരളം, ഇന്ത്യ</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
